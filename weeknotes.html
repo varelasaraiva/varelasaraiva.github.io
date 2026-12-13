@@ -24,7 +24,7 @@
               type="application/atom+xml"
               title="Pedro Varela Saraiva - weeknotes (Atom)"
               href="weeknotes.atom" />
-        <link rel="stylesheet" href="css/single.css" />
+        <link rel="stylesheet" href="css/single.css?v=2" />
         
         <script data-goatcounter="https://varelasaraiva.goatcounter.com/count"
                 async
@@ -67,11 +67,7 @@
                             
                                 <a href="subscribe.html">/subscribe</a>,
                                 
-                                <a href="weeknotes-202624.html">Weeknotes 202624</a>,
-                                
-                                <a href="weeknotes-202628.html">Weeknotes 202628</a>,
-                                
-                                <a href="weeknotes-202631.html">Weeknotes 202631</a>
+                                <a href="weeknotes-202624.html">Weeknotes 202624</a>
                                 
                             
                         </span>
@@ -133,7 +129,7 @@
 <span class="weeknotes-cell no-note">47</span>
 <span class="weeknotes-cell no-note">48</span>
 <span class="weeknotes-cell no-note">49</span>
-<span class="weeknotes-cell no-note">50</span>
+<a href="weeknotes-202650.html" class="weeknotes-cell has-note" title="Weeknotes 202650">50</a>
 <span class="weeknotes-cell no-note">51</span>
 <span class="weeknotes-cell no-note">52</span>
 </div>
@@ -230,7 +226,7 @@
                   const prevBtn = document.querySelector(".lightbox-prev");
                   const nextBtn = document.querySelector(".lightbox-next");
 
-                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar)"));
+                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar):not(.book-cover-img)"));
                   if (items.length === 0) return;
 
                   let currentIndex = -1;

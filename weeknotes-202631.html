@@ -24,7 +24,7 @@
               type="application/atom+xml"
               title="Pedro Varela Saraiva - weeknotes (Atom)"
               href="weeknotes.atom" />
-        <link rel="stylesheet" href="css/single.css" />
+        <link rel="stylesheet" href="css/single.css?v=2" />
         
         <script data-goatcounter="https://varelasaraiva.goatcounter.com/count"
                 async
@@ -89,7 +89,7 @@
                         <p>This Saturday, we went to Hertford to meet the lovely baby E for the first time. It’s always nice to spend time in Hertford—it’s such a pleasant town.</p>
 <p style="text-align: center; font-size: 18px; color: #ccc; margin: 30px 0px">* * *</p>
 
-<p>On the digital gardening front, I finished a new feature: the <a href="photos.html" class="internal-link">photos</a> page, where all photos posted in <a href="weeknotes.html" class="internal-link">weeknotes</a> are scraped and displayed in a mosaic of thumbnails. There were also some fixes to the <a href="subscribe.html" class="internal-link">RSS</a> feeds to make them more standards-compliant.</p>
+<p>On the digital gardening front, I finished a new feature: the <a href="photos.html" class="internal-link">photos</a> page, where all photos posted in weeknotes are scraped and displayed in a mosaic of thumbnails. There were also some fixes to the <a href="subscribe.html" class="internal-link">RSS</a> feeds to make them more standards-compliant.</p>
 <p style="text-align: center; font-size: 18px; color: #ccc; margin: 30px 0px">* * *</p>
 
 <p>I have been trying to get back to trading some of my phone screen time for my Kindle. Since last year, I’ve been trying several ways of having a healthier relationship with my phone: uninstalling social apps, installing a more boring, text-based, application launcher, blocking loading certain websites in the browser, etc.</p>
@@ -151,7 +151,7 @@
                   const prevBtn = document.querySelector(".lightbox-prev");
                   const nextBtn = document.querySelector(".lightbox-next");
 
-                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar)"));
+                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar):not(.book-cover-img)"));
                   if (items.length === 0) return;
 
                   let currentIndex = -1;

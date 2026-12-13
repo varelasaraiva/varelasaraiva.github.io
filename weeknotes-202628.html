@@ -24,7 +24,7 @@
               type="application/atom+xml"
               title="Pedro Varela Saraiva - weeknotes (Atom)"
               href="weeknotes.atom" />
-        <link rel="stylesheet" href="css/single.css" />
+        <link rel="stylesheet" href="css/single.css?v=2" />
         
         <script data-goatcounter="https://varelasaraiva.goatcounter.com/count"
                 async
@@ -94,7 +94,7 @@
 <ul>
 <li>Added autolinking the first occurrence of words or n-grams in markdown content to existing wiki node slugs, titles or aliases. It supports a blocklist file to specify nodes that are not meant to be autolinked.</li>
 <li>Added autolinking of words or n-grams to an external URL, as mapped in a JSON file.</li>
-<li>The <a href="weeknotes.html" class="internal-link">weeknotes</a> archive is now dynamically generated.</li>
+<li>The weeknotes archive is now dynamically generated.</li>
 <li>Added better navigation to individual weeknotes.</li>
 <li>Applied typographical embellishments like auto replacing dashes with en- or em-dashes, straight quotes with curly quotes, and shortcodes with emojis.</li>
 </ul>
@@ -145,7 +145,7 @@
                   const prevBtn = document.querySelector(".lightbox-prev");
                   const nextBtn = document.querySelector(".lightbox-next");
 
-                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar)"));
+                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar):not(.book-cover-img)"));
                   if (items.length === 0) return;
 
                   let currentIndex = -1;

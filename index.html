@@ -1,139 +1,216 @@
-<!doctype html>
+<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, user-scalable=yes"
-    />
-    <title>VS.com</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/favicon-32x32.png"
-    />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="Pedro Varela Saraiva - weeknotes"
-      href="weeknotes.rss"
-    />
-    <link
-      rel="alternate"
-      type="application/atom+xml"
-      title="Pedro Varela Saraiva - weeknotes (Atom)"
-      href="weeknotes.atom"
-    />
-    <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="Pedro Varela Saraiva - diff log"
-      href="difflog.rss"
-    />
-    <link
-      rel="alternate"
-      type="application/atom+xml"
-      title="Pedro Varela Saraiva - diff log (Atom)"
-      href="difflog.atom"
-    />
-    <link rel="stylesheet" href="css/single.css" />
-    <!--[if lt IE 9]>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+        <title>VS.com</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+        <link rel="icon"
+              type="image/png"
+              sizes="32x32"
+              href="assets/favicon-32x32.png" />
+        <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+        <link rel="alternate"
+              type="application/rss+xml"
+              title="Pedro Varela Saraiva - weeknotes"
+              href="weeknotes.rss" />
+        <link rel="alternate"
+              type="application/atom+xml"
+              title="Pedro Varela Saraiva - weeknotes (Atom)"
+              href="weeknotes.atom" />
+        <link rel="stylesheet" href="css/single.css" />
+        <!--[if lt IE 9]>
       <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
     <![endif]-->
-    <link rel="me" href="https://mastodon.social/@varelasaraiva" />
-    <script
-      data-goatcounter="https://varelasaraiva.goatcounter.com/count"
-      async
-      src="//gc.zgo.at/count.js"
-    ></script>
-  </head>
-  <body>
-    <div id="container">
-      <h1
-        style="
-          font-size: 7em;
-          letter-spacing: -0.05em;
-          margin: 80px 0px 30px 0px;
-        "
-      >
-        Hello
-      </h1>
-      <img
-        src="assets/avatar_128.png"
-        style="float: right; margin: 0 30px 30px 30px; padding: 0; width: 128px"
-      />
-      <p>
-        Welcome. I'm Pedro Varela Saraiva, a data scientist working in the telco
-        sector, currently living in a leafy part of South East England somewhere
-        between London and Cambridge. Husband and dad of two girls.
-      </p>
-
-      <p>
-        Start here:
-        <!--<a href="now.html">/now</a>-->
-        <!--<a href="about.html">/about</a>-->
-        <a href="weeknotes.html">/weeknotes</a>
-        <a href="photos.html">/photos</a>
-        <a href="subscribe.html">/subscribe</a>
-        <!--<a href="#" id="search-trigger">/search</a>-->
-      </p>
-
-      <p>
-        Contact me by
-        <a id="email-link" href="#">email</a>.
-        <script>
+        <link rel="me" href="https://mastodon.social/@varelasaraiva" />
+        <script data-goatcounter="https://varelasaraiva.goatcounter.com/count"
+                async
+                src="//gc.zgo.at/count.js"></script>
+    </head>
+    <body>
+        <div id="container">
+            <h1 style="font-size: 7em;
+                       letter-spacing: -0.05em;
+                       margin: 80px 0px 30px 0px">Hello</h1>
+            <img src="assets/avatar_128.png"
+                 style="float: right;
+                        margin: 0 30px 30px 30px;
+                        padding: 0;
+                        width: 128px" />
+            <p>
+                Welcome. I'm Pedro Varela Saraiva, a data scientist working in the telecom
+                sector, currently living in a leafy part of South East England somewhere
+                between London and Cambridge. Husband and dad of two girls.
+            </p>
+            <p>
+                Start here:
+                <!--<a href="now.html">/now</a>-->
+                <!--<a href="about.html">/about</a>-->
+                <a href="weeknotes.html">/weeknotes</a>
+                <a href="photos.html">/photos</a>
+                <a href="library.html">/library</a>
+                <a href="subscribe.html">/subscribe</a>
+                <!--<a href="#" id="search-trigger">/search</a>-->
+            </p>
+            
+                <h2>Other relevant nodes</h2>
+                <div class="node-tabs" role="tablist" aria-label="Node sorting">
+                    <span class="node-tabs-label">Sort by:</span>
+                    
+                        <button type="button"
+                                class="node-tab active"
+                                role="tab"
+                                aria-selected="true"
+                                data-tab-target="tab-recent">Recently modified</button>
+                    
+                    
+                        <button type="button"
+                                class="node-tab"
+                                role="tab"
+                                aria-selected="false"
+                                data-tab-target="tab-connected">Most connected</button>
+                    
+                </div>
+                
+                    <p id="tab-recent" class="node-tab-panel active" role="tabpanel">
+                        
+                            <a href="the-screwtape-letters.html">The Screwtape Letters</a>,
+                        
+                            <a href="causal-inference-statistics.html">Causal Inference in Statistics: A Primer</a>,
+                        
+                            <a href="causal-inference-in-python.html">Causal Inference in Python</a>,
+                        
+                            <a href="an-introduction-to-statistical-learning.html">An Introduction to Statistical Learning</a>,
+                        
+                            <a href="the-sovereignity-of-good.html">The Sovereignty of Good</a>,
+                        
+                            <a href="the-sea-the-sea.html">The Sea, The Sea</a>,
+                        
+                            <a href="the-joy-of-x.html">The Joy of X</a>,
+                        
+                            <a href="sync.html">Sync</a>,
+                        
+                            <a href="other-minds.html">Other Minds</a>,
+                        
+                            <a href="notes-on-complexity.html">Notes on Complexity</a>
+                        
+                    </p>
+                
+                
+                    <p id="tab-connected"
+                       class="node-tab-panel"
+                       role="tabpanel">
+                        
+                            <a href="the-screwtape-letters.html">The Screwtape Letters</a>,
+                        
+                            <a href="sync.html">Sync</a>,
+                        
+                            <a href="pixelbook.html">Pixelbook</a>,
+                        
+                            <a href="obsidian.html">Obsidian</a>,
+                        
+                            <a href="causal-inference-statistics.html">Causal Inference in Statistics: A Primer</a>,
+                        
+                            <a href="causal-inference-in-python.html">Causal Inference in Python</a>,
+                        
+                            <a href="an-introduction-to-statistical-learning.html">An Introduction to Statistical Learning</a>,
+                        
+                            <a href="the-sovereignity-of-good.html">The Sovereignty of Good</a>,
+                        
+                            <a href="the-sea-the-sea.html">The Sea, The Sea</a>,
+                        
+                            <a href="the-joy-of-x.html">The Joy of X</a>
+                        
+                    </p>
+                
+                <script>
+          (function () {
+            var tabs = document.querySelectorAll(".node-tab");
+            var panels = document.querySelectorAll(".node-tab-panel");
+            tabs.forEach(function (tab) {
+              tab.addEventListener("click", function () {
+                var targetId = tab.getAttribute("data-tab-target");
+                tabs.forEach(function (t) {
+                  var isActive = t === tab;
+                  t.classList.toggle("active", isActive);
+                  t.setAttribute("aria-selected", isActive ? "true" : "false");
+                });
+                panels.forEach(function (panel) {
+                  panel.classList.toggle("active", panel.id === targetId);
+                });
+              });
+            });
+          })();
+                </script>
+                <p>
+                    <span class="node-tabs-label" style="font-size: 0.8rem;">Press Ctrl/Cmd+K for full-text search.</span>
+                </p>
+            
+            
+                <h2>Tags</h2>
+                <p>
+                    
+                        <a href="tag/slash-pages.html">#slash-pages</a>,
+                    
+                        <a href="tag/textbooks.html">#textbooks</a>,
+                    
+                        <a href="tag/causal-inference.html">#causal-inference</a>,
+                    
+                        <a href="tag/books.html">#books</a>,
+                    
+                        <a href="tag/machine-learning.html">#machine-learning</a>,
+                    
+                        <a href="tag/device.html">#device</a>,
+                    
+                        <a href="tag/tutorial.html">#tutorial</a>
+                    
+                </p>
+            
+            <p>
+                Contact me by
+                <a id="email-link" href="#">email</a>.
+                <script>
           (function () {
             var email = atob("dmFyZWxhc2FyYWl2YUBnbWFpbC5jb20=");
             var link = document.getElementById("email-link");
             link.href = "mailto:" + email;
           })();
-        </script>
-      </p>
-      <div id="footer">© 2023-2026 Pedro Varela Saraiva</div>
-    </div>
-    <!-- Search Modal -->
-    <div class="search-overlay" id="search-overlay">
-      <div class="search-container">
-        <div class="search-input-wrapper">
-          <img
-            src="assets/search.svg"
-            alt="Search"
-            width="16"
-            height="16"
-            style="opacity: 0.5"
-          />
-          <input
-            class="search-input"
-            id="search-input"
-            type="text"
-            placeholder="Search pages..."
-            autocomplete="off"
-            spellcheck="false"
-            aria-label="Search"
-          />
-          <kbd
-            style="
-              font-size: 0.75rem;
-              color: #aaa;
-              border: 1px solid #ddd;
-              padding: 2px 6px;
-              border-radius: 4px;
-              font-family: inherit;
-            "
-            >Esc</kbd
-          >
+                </script>
+            </p>
+            <div id="footer">© 2023-2026 Pedro Varela Saraiva</div>
         </div>
-        <div class="search-results" id="search-results"></div>
-        <div class="search-hint">
-          <kbd>↑↓</kbd> navigate &nbsp; <kbd>↵</kbd> open &nbsp;
-          <kbd>esc</kbd> close
+        <!-- Search Modal -->
+        <div class="search-overlay" id="search-overlay">
+            <div class="search-container">
+                <div class="search-input-wrapper">
+                    <img src="assets/search.svg"
+                         alt="Search"
+                         width="16"
+                         height="16"
+                         style="opacity: 0.5" />
+                    <input class="search-input"
+                           id="search-input"
+                           type="text"
+                           placeholder="Search pages..."
+                           autocomplete="off"
+                           spellcheck="false"
+                           aria-label="Search" />
+                    <kbd style="font-size: 0.75rem;
+                                color: #aaa;
+                                border: 1px solid #ddd;
+                                padding: 2px 6px;
+                                border-radius: 4px;
+                                font-family: inherit">Esc</kbd>
+                </div>
+                <div class="search-results" id="search-results"></div>
+                <div class="search-hint">
+                    <kbd>↑↓</kbd> navigate &nbsp; <kbd>↵</kbd> open &nbsp;
+                    <kbd>esc</kbd> close
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-    <script src="assets/search.js"></script>
-  </body>
+        <script src="assets/search.js"></script>
+    </body>
 </html>

@@ -24,7 +24,7 @@
               type="application/atom+xml"
               title="Pedro Varela Saraiva - weeknotes (Atom)"
               href="weeknotes.atom" />
-        <link rel="stylesheet" href="css/single.css" />
+        <link rel="stylesheet" href="css/single.css?v=2" />
         
         <script data-goatcounter="https://varelasaraiva.goatcounter.com/count"
                 async
@@ -64,7 +64,9 @@
                         <br />
                         Links to here:
                         
-                                No backlinks
+                            
+                                <a href="bio.html">Bio</a>
+                                
                             
                         </span>
                     </div>
@@ -127,7 +129,7 @@
                   const prevBtn = document.querySelector(".lightbox-prev");
                   const nextBtn = document.querySelector(".lightbox-next");
 
-                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar)"));
+                  const items = Array.from(document.querySelectorAll("#content img:not(#metadata img):not(.avatar):not(.book-cover-img)"));
                   if (items.length === 0) return;
 
                   let currentIndex = -1;

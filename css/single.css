@@ -262,7 +262,6 @@ td {
   align-items: center;
   margin-bottom: 25px;
   padding-bottom: 15px;
-  border-bottom: 1px solid #eee;
   font-size: 0.9rem;
 }
 
@@ -304,7 +303,7 @@ td {
 
 /* Weeknotes grid layout */
 .weeknotes-year-container {
-  max-width: 480px;
+  max-width: 720px;
   margin: 0 auto;
   text-align: left;
 }
@@ -315,9 +314,9 @@ td {
 
 .weeknotes-grid {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  grid-template-columns: repeat(12, 1fr);
   gap: 10px;
-  max-width: 480px;
+  max-width: 720px;
   margin: 20px 0 40px 0;
 }
 
@@ -353,6 +352,13 @@ td {
   color: #ccc;
   border: 1px solid #eee;
   cursor: default;
+}
+
+@media (max-width: 480px) {
+  .weeknotes-grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+  }
 }
 
 /* Figure & Figcaption styling for images with captions */
@@ -726,3 +732,327 @@ img {
   font-family: "IBM Plex Sans", sans-serif;
   background: #f9f9f9;
 }
+
+/* Book & Paper Layout */
+.book-info-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 28px;
+  margin-bottom: 32px;
+  padding: 20px;
+  background-color: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.book-cover {
+  flex: 0 0 150px;
+  width: 150px;
+}
+
+.book-cover img.book-cover-img {
+  display: block;
+  width: 150px;
+  max-width: 150px;
+  height: auto;
+  margin: 0;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+.book-cover-placeholder {
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(145deg, #e0fbf7 0%, #c8f4ec 100%);
+  border: 1px solid #a7f3e8;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  text-align: center;
+}
+
+.book-cover-placeholder-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.book-cover-placeholder-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #005f50;
+  line-height: 1.25;
+}
+
+.book-cover-placeholder-author {
+  font-size: 0.75rem;
+  color: #008f7a;
+}
+
+.book-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-meta-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-meta-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.book-meta-item dt {
+  font-weight: 600;
+  color: #555;
+  min-width: 75px;
+  margin: 0;
+}
+
+.book-meta-item dd {
+  margin: 0;
+  color: #111;
+  flex: 1;
+}
+
+.book-status-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: #eee;
+  color: #444;
+}
+
+.book-status-finished {
+  background-color: #e0fbf7;
+  color: #007a67;
+  border: 1px solid #a7f3e8;
+}
+
+.book-status-reading {
+  background-color: #fff8db;
+  color: #8a6500;
+  border: 1px solid #ffe58f;
+}
+
+.book-status-to_read {
+  background-color: #f2f4f7;
+  color: #475467;
+  border: 1px solid #e4e7ec;
+}
+
+.book-rating-stars {
+  color: #f59e0b;
+  letter-spacing: 1px;
+  font-size: 1.05rem;
+}
+
+.book-rating-score {
+  color: #666;
+  font-size: 0.85rem;
+  margin-left: 4px;
+}
+
+.book-review {
+  clear: both;
+  margin-top: 24px;
+}
+
+.library-item-meta {
+  color: #666;
+  font-size: 0.9em;
+}
+
+.library-item-stars {
+  color: #f59e0b;
+  font-size: 0.9em;
+  margin-left: 4px;
+}
+
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 150px);
+  gap: 28px 32px;
+  margin: 20px 0 32px 0;
+  justify-content: start;
+}
+
+.library-book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 150px;
+}
+
+.library-book-cover-link {
+  display: block;
+  width: 150px;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.library-book-cover-link:hover {
+  background-color: transparent;
+}
+
+.library-book-cover {
+  flex: 0 0 auto;
+  width: 150px;
+}
+
+.library-book-cover img.book-cover-img {
+  display: block;
+  width: 150px;
+  max-width: 150px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.library-book-cover-link:hover img.book-cover-img,
+.library-book-cover-link:hover .book-cover-placeholder {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+}
+
+.library-book-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+  width: 100%;
+}
+
+.library-book-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.library-book-author {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.3;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .book-info-row {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .book-details {
+    width: 100%;
+  }
+}
+
+/* Frontpage Node Tabs */
+h2 + .node-tabs {
+  margin-top: -12px;
+}
+
+.node-tabs {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0 0 12px 0;
+  font-size: 0.8rem;
+}
+
+.node-tabs-label {
+  color: #777;
+}
+
+.node-tab {
+  position: relative;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 500;
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.node-tab:hover {
+  color: #000;
+  background-color: aquamarine;
+  text-decoration: none;
+}
+
+.node-tab:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.node-tab.active {
+  color: #000;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.node-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 2px;
+  background-color: #000;
+}
+
+.node-tab.active:hover {
+  background-color: transparent;
+}
+
+.node-tab-panel {
+  display: none;
+}
+
+.node-tab-panel.active {
+  display: block;
+}
+
+/* Mastodon Embeds */
+blockquote.mastodon-embed {
+  box-sizing: content-box;
+  width: 100%;
+  max-width: min(540px, calc(100% - 2px)) !important;
+  min-width: min(270px, calc(100% - 2px)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+blockquote.mastodon-embed iframe {
+  width: 100%;
+  max-width: 100%;
+  overflow-y: auto !important;
+}
+
+
